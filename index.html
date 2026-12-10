@@ -292,7 +292,7 @@ footer.foot{display:none}
     <p class="lb">Knit Drop · Triko kataloğu</p>
     <h1>FW Star Banner Knit</h1>
     <p class="pz">₺1.499,00 · 5 renk</p>
-    <a class="rb" href="#renkler">Şimdi satın al</a>
+    <a class="rb" href="https://www.flawwears.com/three-stripe-boxy-fit-knit4" target="_top" rel="noopener">Şimdi satın al</a>
   </div>
   <button class="vbtn" data-v="v0" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
   <button class="sbtn" id="snd" data-v="v0" aria-label="Sesi aç" aria-pressed="false"><svg class="off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg><svg class="on" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg></button>
@@ -538,7 +538,7 @@ footer.foot{display:none}
 
 <section class="blk thin sh" aria-label="Video: tüyler arasında örgü yakın çekim">
   <div class="im"><video id="v1" autoplay muted loop playsinline preload="metadata" poster="kint.jpg"><source src="kint.mp4" type="video/mp4"></video></div>
-  <div class="cap"><a class="rb cta-big" href="#renkler">Satın al<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cap"><a class="rb cta-big" href="https://www.flawwears.com/three-stripe-boxy-fit-knit4" target="_top" rel="noopener">Satın al<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <button class="vbtn" data-v="v1" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
 </section>
 </div>
@@ -676,5 +676,27 @@ function chk(){busy=false;var y=window.scrollY,ct=h.getBoundingClientRect().top+
 addEventListener("scroll",function(){if(!busy){busy=true;requestAnimationFrame(chk)}},{passive:true});
 })();
 </script>
+<style>/* urun-linkleri */.kbuy{cursor:pointer}</style>
+<script>/* urun-linkleri: her gorsel/video, icindeki urunun sayfasina gider */
+(()=>{const T="_top";
+const U={bordo:"https://www.flawwears.com/three-stripe-boxy-fit-knit4",lacivert:"https://www.flawwears.com/three-stripe-boxy-fit-knit2",yesil:"https://www.flawwears.com/three-stripe-boxy-fit-knit",gri:"https://www.flawwears.com/three-stripe-boxy-fit-knit3",siyah:"https://www.flawwears.com/three-stripe-boxy-fit-knit1"};
+const M={"hero3.mp4":"bordo","kint7.mp4":"yesil","kint6.mp4":"bordo","kint.mp4":"bordo",
+"k-info2.webp":[.66,"lacivert","bordo"],"k-yatan.webp":[.52,"lacivert","bordo"],"k-bnr-d.webp":[.505,"yesil","gri"],"k-bnr-m.webp":[.52,"yesil","gri"],
+"po-a.webp":"gri","po-b.webp":"yesil","po-c.webp":"lacivert","po-d.webp":"bordo","k-yer-bordo.webp":"bordo",
+"f-bordo.webp":"bordo","l-rib.webp":"bordo","l-doku.webp":"bordo"};
+const nm=el=>{let s=el.currentSrc||el.src||"";if(!s&&el.tagName==="VIDEO"){const so=el.querySelector("source");s=so?so.src:""}return s.split("?")[0].split("/").pop()};
+const fx=(el,x)=>{const r=el.getBoundingClientRect(),nw=el.videoWidth||el.naturalWidth,nh=el.videoHeight||el.naturalHeight,cs=getComputedStyle(el),f=cs.objectFit;
+ if(!nw||!nh||(f!=="cover"&&f!=="contain"))return (x-r.left)/r.width;
+ const s=f==="cover"?Math.max(r.width/nw,r.height/nh):Math.min(r.width/nw,r.height/nh),dw=nw*s,p=(cs.objectPosition||"50%").split(" ")[0];
+ const off=p.endsWith("%")?(r.width-dw)*parseFloat(p)/100:parseFloat(p)||0;return (x-r.left-off)/dw};
+const pick=(el,x)=>{const m=M[nm(el)];if(!m)return null;if(typeof m==="string")return U[m];return U[fx(el,x)<m[0]?m[1]:m[2]]};
+const mark=()=>document.querySelectorAll("img,video").forEach(el=>{if(M[nm(el)])el.classList.add("kbuy")});
+mark();addEventListener("load",mark);setTimeout(mark,1500);setTimeout(mark,4000);
+document.addEventListener("click",e=>{const t=e.target;if(!(t instanceof Element)||t.closest("a,button,input,label,select,textarea"))return;
+ let el=t.closest("img,video");
+ if(!el||!M[nm(el)]){const sec=t.closest("section.blk,.gm-st");if(sec)el=[...sec.querySelectorAll("video,img")].find(v=>M[nm(v)]&&v.getBoundingClientRect().width>0)||el}
+ if(!el)return;const u=pick(el,e.clientX);if(!u)return;e.preventDefault();window.open(u,T,T==="_blank"?"noopener":"")});
+document.querySelectorAll("section.blk .cap, .gm-st").forEach(c=>c.classList.add("kbuy"));
+})();</script>
 </body>
 </html>

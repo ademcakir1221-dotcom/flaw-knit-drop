@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="tr" style="background:#e9e0d6;color-scheme:light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knit Drop (Revize) | FLAW WEAR</title>
+<meta name="description" content="Knit Drop: FW Star Banner Knit. Premium gramaj; soğuk savar iplik yapısı, pamuksu doku, boxy fit, beş renk. ₺1.499,00.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:"Associate Sans";font-weight:300;font-display:swap;src:url(AssociateSans-Light.woff2) format("woff2")}
+@font-face{font-family:"Associate Sans";font-weight:400;font-display:swap;src:url(AssociateSans-Regular.woff2) format("woff2")}
+@font-face{font-family:"Associate Sans";font-weight:500;font-display:swap;src:url(AssociateSans-Medium.woff2) format("woff2")}
+@font-face{font-family:"Associate Sans";font-weight:700;font-display:swap;src:url(AssociateSans-Bold.woff2) format("woff2")}
+/* plan: lookbook kataloğu. Kâğıt tonu zemin, siyah Associate Sans, tam genişlik görsel sıraları, görselin altında eşleşen künye yazıları. Tek tema. */
+:root{--bg:#e9e0d6;--ink:#111;--mute:#5f574e;--line:#cdc1b4;--soft:#e1d6ca;--brd:#7a1f2e;
+  --sans:"Associate Sans","Helvetica Neue",Helvetica,Arial,sans-serif;--pad:clamp(14px,2.6vw,40px);--hh:68px;--out:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 10px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[hidden]{display:none!important}
+.eyebrow{font:700 11.5px/1.3 var(--sans);letter-spacing:.14em}
+h2{font:300 clamp(30px,4.2vw,62px)/1.06 var(--sans);letter-spacing:-.03em;text-wrap:balance}
+h2 b,h1 b{font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:99px;border:1px solid transparent;font:500 13px/1 var(--sans);letter-spacing:.02em;white-space:nowrap;transition:background .25s,color .25s,border-color .25s}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--brd)}
+.btn.white{background:#fff;color:var(--ink)}.btn.white:hover{background:var(--ink);color:#fff}
+.btn.glass{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.75);color:#fff;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.btn.glass:hover{background:#fff;color:var(--ink)}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ana video ses düğmesi: tarayıcılar sesli otomatik oynatmaya izin vermez, video sessiz başlar; dokununca ses açılır */
+.sbtn{position:absolute;z-index:3;right:calc(var(--pad) + 50px);bottom:clamp(18px,2.6vw,40px);width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center;cursor:pointer}
+.sbtn svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sbtn svg path:first-child{fill:#fff;stroke:none}
+.sbtn .on{display:none}.sbtn.live .on{display:block}.sbtn.live .off{display:none}
+.hero .cap{max-width:calc(100% - 2 * var(--pad) - 104px)}
+
+/* föy + video tam genişlik, kenar boşluğu yok */
+.sp{width:100%!important;margin-left:0;margin-right:0}
+/* telefonda ürün bilgisi görselin altında değil, üstünde: renk düğmeleri görselin altına oturur, özellik listesi gizlenir */
+@media (max-width:620px){.plate .ky,.plate .pt{display:none}.plate .tb{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:0 var(--pad) 16px}.plate .sw{margin-top:0}}
+
+/* afiş şeridi: kesintisiz akış */
+.sl{overflow:hidden}
+.sl .st{height:clamp(280px,30vw,460px);width:max-content;gap:0;overflow:visible;scroll-snap-type:none;animation:afs var(--afd,60s) linear infinite}
+.sl .sx{margin-right:var(--g)}
+.sl .st.off{animation-play-state:paused}
+@keyframes afs{to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.sl{overflow-x:auto}.sl .st{animation:none}}
+
+/* ürün bandı: bilgisayarda geniş, telefonda dikey görsel; kesilmeden tam genişlik */
+.kb .im{aspect-ratio:1920/859}
+@media (max-width:760px){.kb .im{aspect-ratio:767/1200}}
+
+/* en alttaki ince video bandı, üstünde satın al */
+.thin{height:clamp(210px,24vw,380px)}
+.thin .im{height:100%}
+.thin .im video{object-position:50% 50%}
+
+/* en alttaki büyük satın al */
+.thin .cap{left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);max-width:none;align-items:center}
+.thin .cap .rb.cta-big{height:auto;min-height:0;gap:14px;padding:clamp(20px,1.8vw,28px) clamp(46px,4.6vw,76px);font:700 clamp(22px,2.4vw,34px)/1 var(--sans);letter-spacing:-.01em;background:#fff;color:#111;box-shadow:0 14px 44px rgba(0,0,0,.32)}
+.thin .cap .rb.cta-big svg{width:1.05em;height:1.05em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.cta-big:hover svg{transform:translateX(4px)}
+@media (prefers-reduced-motion:no-preference){.cta-big::after{content:"";position:absolute;inset:-6px;border-radius:99px;border:2px solid rgba(255,255,255,.85);animation:ctap 2.2s ease-out infinite;pointer-events:none}}
+.cta-big{position:relative}
+@keyframes ctap{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.18)}}
+/* sonsuz sayfa: sonda sayfanın başı tekrar gelir */
+.loop{padding-top:var(--hh)}
+.loop .hero{position:relative}
+.loop .vbtn,.loop .sbtn{pointer-events:none}
+
+/* premium gramaj: sitenin fotoğraf ve afiş diliyle; tüylü zemin, uçuşan tüyler, gerçek ürün fotoğrafı üstünde büyüteç */
+.gm{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);grid-template-areas:"tx st" "sg st";align-items:center;column-gap:clamp(28px,5vw,96px);row-gap:clamp(22px,2.6vw,40px);margin-top:var(--g);padding:clamp(40px,5vw,88px) var(--pad);background:#e6dbcf;color:#111}
+.gm-bg{position:absolute;inset:0;background:url(gm-bg.webp) center/cover;opacity:.5}
+.gm-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(233,224,214,.85),rgba(233,224,214,.35) 60%,rgba(233,224,214,.15))}
+.gm-tx,.gm-sg,.gm-st{position:relative;z-index:1}
+.gm-tx{grid-area:tx;align-self:end}
+.gm-k{font:700 11px/1.3 var(--sans);letter-spacing:.16em;color:#1B2444}
+.gm-h{margin:14px 0 0;font:700 italic clamp(50px,7vw,116px)/.84 var(--sans);letter-spacing:-.06em;color:#1B2444}
+.gm-sub{display:inline-block;margin-top:clamp(16px,1.6vw,24px);padding:10px 2px;border-top:1.5px solid #1B2444;border-bottom:1.5px solid #1B2444;font:700 italic clamp(11px,1vw,14px)/1.2 var(--sans);letter-spacing:.09em;color:#1B2444}
+.gm-p{margin-top:clamp(14px,1.4vw,20px);max-width:34ch;font:400 italic clamp(16px,1.45vw,21px)/1.38 var(--sans);letter-spacing:-.01em;color:#2a2622}
+.gm-p b{font-weight:700}.gm-p .c{color:#1B2444}.gm-p .w{color:#7A1F2E}
+.gm-sg{grid-area:sg;align-self:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:640px;margin:0;padding:0;list-style:none}
+.gm-sg button{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;row-gap:3px;width:100%;padding:14px 16px 17px;border:1.5px solid rgba(27,36,68,.22);background:rgba(246,240,228,.4);color:#1B2444;text-align:left;cursor:pointer;overflow:hidden;transition:border-color .3s,background .3s}
+.gm-sg button:hover{border-color:rgba(27,36,68,.5)}
+.gm-sg em{grid-row:1/3;font:700 italic 13px/1.5 var(--sans);opacity:.5}
+.gm-sg b{font:700 italic clamp(14px,1.15vw,17px)/1.15 var(--sans);letter-spacing:-.01em}
+.gm-sg span{font:400 italic 13px/1.3 var(--sans);color:#3d3833}
+.gm-sg i{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(27,36,68,.1)}
+.gm-sg i::before{content:"";position:absolute;inset:0;background:#7A1F2E;transform:scaleX(0);transform-origin:0 50%}
+.gm[data-s="1"] li:nth-child(1) button,.gm[data-s="2"] li:nth-child(2) button,.gm[data-s="3"] li:nth-child(3) button,.gm[data-s="4"] li:nth-child(4) button{border-color:#1B2444;background:rgba(255,255,255,.62)}
+.gm[data-s="1"] li:nth-child(1) em,.gm[data-s="2"] li:nth-child(2) em,.gm[data-s="3"] li:nth-child(3) em,.gm[data-s="4"] li:nth-child(4) em{opacity:1;color:#7A1F2E}
+.gm.auto[data-s="1"] li:nth-child(1) i::before,.gm.auto[data-s="2"] li:nth-child(2) i::before,.gm.auto[data-s="3"] li:nth-child(3) i::before,.gm.auto[data-s="4"] li:nth-child(4) i::before{animation:gmbar var(--gt,4.6s) linear forwards}
+.gm:not(.auto)[data-s="1"] li:nth-child(1) i::before,.gm:not(.auto)[data-s="2"] li:nth-child(2) i::before,.gm:not(.auto)[data-s="3"] li:nth-child(3) i::before,.gm:not(.auto)[data-s="4"] li:nth-child(4) i::before{transform:none}
+@keyframes gmbar{to{transform:none}}
+.gm-st{grid-area:st;justify-self:end;width:min(100%,64svh);aspect-ratio:1080/1350}
+.gm-st::before{content:"";position:absolute;inset:-12px;border:1.5px solid #1B2444;pointer-events:none}
+.gm-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;box-shadow:0 22px 50px rgba(60,38,22,.22)}
+.gm{--lx:50;--ly:74}
+.gm[data-s="2"]{--lx:60;--ly:58}
+.gm[data-s="3"]{--lx:50;--ly:50}
+.gm[data-s="4"]{--lx:78;--ly:64}
+.gm-lens{position:absolute;z-index:2;width:42%;aspect-ratio:1;border-radius:50%;overflow:hidden;left:calc(var(--lx) * 1% - 21%);top:calc(var(--ly) * 1% - 16.8%);border:5px solid #f6f0e4;box-shadow:0 18px 44px rgba(40,18,8,.4);transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1),opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.gm-lens img{position:absolute;width:571%;max-width:none;height:auto;left:calc(50% - var(--lx) * 5.71%);top:calc(50% - var(--ly) * 7.14%);transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1)}
+.gm[data-s="3"] .gm-lens{opacity:0;transform:scale(.6)}
+.gm-box{position:absolute;z-index:1;left:24%;top:24%;width:53%;height:58%;border:2.5px dashed #fff;opacity:0;transform:scale(1.06);transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+.gm[data-s="3"] .gm-box{opacity:1;transform:none}
+.gm-box span{position:absolute;font:700 italic clamp(11px,1.05vw,15px)/1 var(--sans);letter-spacing:.06em;color:#fff;white-space:nowrap}
+.gm-box .w{left:50%;top:-1.9em;transform:translateX(-50%)}
+.gm-box .h{right:-1.7em;top:50%;transform:translate(50%,-50%) rotate(90deg)}
+.gm-tags{position:absolute;z-index:3;left:6%;right:6%;top:5%;height:5.4em;pointer-events:none}
+.gm-tag{position:absolute;left:0;right:0;top:0;margin:0;display:flex;flex-direction:column;gap:6px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45);opacity:0;transform:translateY(-10px);transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.gm-tag b{font:700 italic clamp(22px,2.4vw,38px)/.92 var(--sans);letter-spacing:-.04em}
+.gm-tag span{font:700 italic clamp(13px,1.1vw,16px)/1.2 var(--sans)}
+.gm[data-s="1"] .gm-tag[data-s="1"],.gm[data-s="2"] .gm-tag[data-s="2"],.gm[data-s="3"] .gm-tag[data-s="3"],.gm[data-s="4"] .gm-tag[data-s="4"]{opacity:1;transform:none}
+.gm-st::after{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:34%;background:linear-gradient(rgba(30,12,8,.42),rgba(0,0,0,0));pointer-events:none}
+.gm-fx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.gm-fe{position:absolute;left:var(--x);top:-140px;width:calc(26px * var(--s));animation:gmfall var(--d) linear var(--t) infinite;filter:drop-shadow(0 3px 4px rgba(70,45,25,.28));opacity:.95}
+.gm-fe svg{display:block;width:100%;height:auto;animation:gmsway 3.4s ease-in-out infinite alternate}
+.gm-fe .v{fill:#fbf7ef}.gm-fe .q{fill:none;stroke:#efe6d6;stroke-width:1.6;stroke-linecap:round}.gm-fe .b{fill:none;stroke:rgba(205,190,165,.8);stroke-width:.8;stroke-linecap:round}
+@keyframes gmfall{0%{transform:translate3d(0,0,0) rotate(var(--r))}50%{transform:translate3d(40px,55vh,0) rotate(calc(var(--r) + 80deg))}100%{transform:translate3d(-20px,calc(100% + 1200px),0) rotate(calc(var(--r) + 170deg))}}
+@keyframes gmsway{from{transform:translateX(-14px) rotate(-12deg)}to{transform:translateX(14px) rotate(12deg)}}
+.js .gm:not(.run) .gm-fe,.js .gm:not(.run) .gm-fe svg{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.gm-fx{display:none}.gm-lens,.gm-lens img,.gm-box,.gm-tag{transition:none}}
+@media (max-width:760px){
+  .gm{grid-template-columns:minmax(0,1fr);grid-template-areas:"tx" "st" "sg";padding:36px var(--pad) 40px}
+  .gm-bg::after{background:rgba(233,224,214,.6)}
+  .gm-st{justify-self:center;width:calc(100% - 24px);margin:12px auto}
+  .gm-sg{max-width:none}
+  .gm-sg button{padding:12px 12px 15px;column-gap:8px}
+  .gm-sg span{font-size:12px}
+}
+
+/* footer gizli: sayfa sonsuz akar */
+footer.foot{display:none}
+
+/* premium gramaj sahnesi v2: sitede başka yerde olmayan dekupe ürün + örgü yakın çekimleri */
+.gm-st{aspect-ratio:1/1.14;width:min(100%,66svh)}
+.gm-st::before{inset:0;border-color:rgba(27,36,68,.55)}
+.gm-st::after{content:none}
+.gm-ph{left:7%;top:4%;width:86%;height:auto;inset:auto;object-fit:contain;box-shadow:none;filter:drop-shadow(0 26px 30px rgba(70,40,22,.3));animation:gmfloat 6s ease-in-out infinite}
+.gm-sh{position:absolute;left:18%;right:18%;bottom:19%;height:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(70,40,22,.3),rgba(70,40,22,0));animation:gmsh 6s ease-in-out infinite}
+@keyframes gmfloat{50%{transform:translateY(-10px) rotate(-.6deg)}}
+@keyframes gmsh{50%{transform:scaleX(.9);opacity:.75}}
+.gm{--lx:50;--ly:70;--tx:50;--ty:70}
+.gm[data-s="2"]{--lx:68;--ly:42;--tx:58;--ty:50}
+.gm[data-s="3"]{--lx:50;--ly:45;--tx:50;--ty:45}
+.gm[data-s="4"]{--lx:76;--ly:36;--tx:85;--ty:52}
+.gm-lens{width:38%;left:calc(var(--lx) * 1% - 19%);top:calc(var(--ly) * 1% - 16.7%);background:#5a1520}
+.gm-lens img{inset:0;left:0;top:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.gm-lens .d{opacity:0}
+.gm[data-s="2"] .gm-lens .d,.gm[data-s="4"] .gm-lens .d{opacity:1}
+.gm[data-s="4"] .gm-lens .d{transform:scale(1.45) rotate(-8deg)}
+.gm[data-s="1"] .gm-lens .r{transform:scale(1.15)}
+.gm-dot{position:absolute;z-index:2;width:14px;height:14px;margin:-7px 0 0 -7px;left:calc(var(--tx) * 1%);top:calc(var(--ty) * 1%);border-radius:50%;background:#7A1F2E;box-shadow:0 0 0 4px rgba(246,240,228,.9),0 0 0 10px rgba(122,31,46,.22);transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.gm[data-s="3"] .gm-dot{opacity:0}
+.gm-box{left:24%;top:5%;width:52%;height:67%;border-color:#1B2444;filter:none}
+.gm-box span{color:#1B2444}
+.gm-tags{top:auto;bottom:2.5%;left:6%;right:6%;height:4.2em}
+.gm-tag{top:auto;bottom:0;align-items:center;text-align:center;color:#1B2444;text-shadow:none}
+.gm-tag b{font-size:clamp(20px,2vw,32px)}
+.gm-tag span{color:#7A1F2E}
+@media (prefers-reduced-motion:reduce){.gm-ph,.gm-sh{animation:none}}
+@media (max-width:760px){.gm-st{width:calc(100% - 24px)}}
+
+.gm-box .w{top:.55em}
+
+.gm-fx{display:none}
+
+/* en alttaki satın al: daha zarif; buzlu cam, ince çerçeve, yavaş parlama */
+.thin .cap .rb.cta-big{gap:12px;padding:clamp(15px,1.3vw,20px) clamp(34px,3.2vw,54px);font:500 clamp(16px,1.55vw,23px)/1 var(--sans);letter-spacing:.01em;background:rgba(24,14,10,.3);color:#fff;border:1px solid rgba(255,255,255,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.18);overflow:hidden;transition:background .3s,color .3s}
+.thin .cap .rb.cta-big:hover{background:#fff;color:#111}
+.thin .cap .rb.cta-big svg{width:1em;height:1em;stroke-width:1.8}
+.thin .cap .rb.cta-big::after{content:none;animation:none}
+@media (prefers-reduced-motion:no-preference){.thin .cap .rb.cta-big::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:skewX(-20deg);animation:ctash 3.6s ease-in-out infinite;pointer-events:none}}
+@keyframes ctash{0%,55%{left:-60%}100%{left:130%}}
+
+/* kampanya görseli telefonda daha ince */
+@media (max-width:760px){.blk.yt .im{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+
+<style>
+.hdr{position:sticky;top:0;z-index:50;height:var(--hh);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 var(--pad);background:rgba(233,224,214,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);color:var(--ink);transition:background .3s,color .3s,border-color .3s}
+.js .hdr.top{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent;color:#fff}
+.hbtn{width:44px;height:44px;margin-left:-8px;display:grid;place-items:center}
+.hbtn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+.logo{position:absolute;left:50%;top:50%;translate:-50% -50%}
+.logo img{height:32px;width:auto;transition:filter .3s}
+.js .hdr.top .logo img{filter:invert(1)}
+.hr{display:flex;align-items:center;gap:4px}
+.srch{display:flex;align-items:center;gap:8px;width:clamp(150px,17vw,250px);height:30px;margin-right:8px;padding:0 10px;border:1px solid var(--ink);border-radius:99px;background:rgba(255,255,255,.7);color:#111;font-size:12.5px}
+.srch svg,.hi svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.srch span{color:#666}
+.hi{position:relative;width:36px;height:44px;display:grid;place-items:center}
+.hi em{position:absolute;right:0;top:5px;min-width:15px;height:15px;border-radius:99px;background:var(--ink);color:#fff;font:700 9px/15px var(--sans);font-style:normal;text-align:center}
+.js .hdr.top .hi em{background:#fff;color:#111}
+.menu{position:fixed;z-index:60;top:0;bottom:0;left:0;width:min(360px,88vw);padding:22px var(--pad) 28px;background:var(--bg);color:var(--ink);transform:translateX(-102%);visibility:hidden;transition:transform .45s var(--out),visibility .45s;overflow-y:auto;display:flex;flex-direction:column;gap:6px}
+.menu.on{transform:none;visibility:visible}
+.menu .mx{align-self:flex-end;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center}
+.menu .mx svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+.menu .ml{padding:7px 0;font:300 24px/1.2 var(--sans);letter-spacing:-.02em}
+.menu .ml:hover{color:var(--brd)}
+.menu h4{margin:22px 0 4px;font:700 11px/1.3 var(--sans);letter-spacing:.14em;color:var(--mute)}
+.menu .ms{padding:6px 0;font-size:15px}
+.scrim{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.scrim.on{opacity:1;visibility:visible}
+@media (max-width:760px){:root{--hh:56px}.logo img{height:26px}.srch{width:36px;height:44px;margin:0;padding:0;border:0;background:none!important;justify-content:center;color:inherit}.srch span,.hi.acc,.hi.fav{display:none}}
+</style>
+<style>
+.mq{height:34px;overflow:hidden;background:#111;color:#fff;font:400 11.5px/34px var(--sans);letter-spacing:.02em;white-space:nowrap}
+.mq div{display:inline-flex;animation:mq 46s linear infinite}
+.mq span{padding:0 22px}
+.mq span::after{content:"·";margin-left:44px;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div>
+<span>KNIT DROP</span><span>Triko kataloğu</span><span>FW Star Banner Knit</span><span>5 renk</span><span>₺1.499,00</span><span>Boxy fit</span><span>Premium gramaj</span><span>Soğuk savar iplik</span><span>Pamuksu doku</span><span>XS-S / M-L / L-XL</span><span>KNIT DROP</span><span>Triko kataloğu</span><span>FW Star Banner Knit</span><span>5 renk</span><span>₺1.499,00</span><span>Boxy fit</span><span>Premium gramaj</span><span>Soğuk savar iplik</span><span>Pamuksu doku</span><span>XS-S / M-L / L-XL</span>
+<span>KNIT DROP</span><span>Triko kataloğu</span><span>FW Star Banner Knit</span><span>5 renk</span><span>₺1.499,00</span><span>Boxy fit</span><span>Premium gramaj</span><span>Soğuk savar iplik</span><span>Pamuksu doku</span><span>XS-S / M-L / L-XL</span><span>KNIT DROP</span><span>Triko kataloğu</span><span>FW Star Banner Knit</span><span>5 renk</span><span>₺1.499,00</span><span>Boxy fit</span><span>Premium gramaj</span><span>Soğuk savar iplik</span><span>Pamuksu doku</span><span>XS-S / M-L / L-XL</span>
+</div></div>
+<header class="hdr" id="hdr">
+  <button class="hbtn" id="menuBtn" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 26 26"><path d="M3 8h20M3 13h20M3 18h20"/></svg></button>
+  <a class="logo" href="https://www.flawwears.com/" target="_top" rel="noopener" aria-label="FLAW WEAR anasayfa"><img src="flaw-logo.png" width="631" height="295" alt="FLAW"></a>
+  <div class="hr">
+    <a class="srch" href="https://www.flawwears.com/Arama?1&amp;kelime=three+stripe" target="_top" rel="noopener" aria-label="flawwears.com'da ara"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>Arama</span></a>
+    <a class="hi acc" href="https://www.flawwears.com/hesabim" target="_top" rel="noopener" aria-label="Hesabım"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.6-3.6 3.3-5.6 7-5.6s6.400 2 7 5.600"/></svg></a>
+    <a class="hi fav" href="https://www.flawwears.com/hesabim" target="_top" rel="noopener" aria-label="Favorilerim"><svg viewBox="0 0 24 24"><path d="m12 4 2.400 5 5.400.700-4 3.800 1 5.400L12 16.300 7.200 18.900l1-5.400-4-3.800 5.400-.700z"/></svg></a>
+    <a class="hi bag" href="https://www.flawwears.com/Sepetim.aspx" target="_top" rel="noopener" aria-label="Sepetim"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.200 12H6.200L5 8z"/><path d="M9 8V6.500a3 3 0 0 1 6 0V8"/></svg><em>0</em></a>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<nav class="menu" id="menu" aria-label="Menü">
+  <button class="mx" id="menuX" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <a class="ml" href="#triko">Triko</a>
+  <a class="ml" href="#gramaj">Premium gramaj</a>
+  <a class="ml" href="#renkler">Renkler</a>
+  <h4>FLAWWEARS.COM</h4>
+  <a class="ms" href="https://www.flawwears.com/new-drop" target="_top" rel="noopener">New Drop</a>
+  <a class="ms" href="https://www.flawwears.com/erkek-kazak" target="_top" rel="noopener">Kazak</a>
+  <a class="ms" href="https://www.flawwears.com/erkek" target="_top" rel="noopener">Erkek</a>
+  <a class="ms" href="https://www.flawwears.com/kadin" target="_top" rel="noopener">Kadın</a>
+  <a class="ms" href="https://www.flawwears.com/flaw-atelier" target="_top" rel="noopener">Flaw Atelier</a>
+</nav>
+
+<main>
+<style>
+:root{--g:2px}
+.blk{position:relative;display:grid;grid-template-columns:var(--cols,minmax(0,1fr));gap:var(--g);margin-top:var(--g);color:#fff}
+.im{position:relative;display:block;min-width:0;min-height:0;overflow:hidden;background:#2b2420;aspect-ratio:var(--ar,auto)}
+.im img,.im video{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
+.one{height:clamp(380px,50vw,88svh)}
+.hero{height:clamp(460px,54vw,90svh)}
+.one .im{height:100%}
+.sh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 50%,rgba(0,0,0,.6) 100%);pointer-events:none}
+.cap{position:absolute;z-index:2;left:var(--pad);bottom:clamp(18px,2.6vw,40px);max-width:calc(100% - 2 * var(--pad) - 56px);display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.cap .lb{font:400 12.5px/1.3 var(--sans)}
+.cap h1,.cap .tt{font:500 clamp(26px,3vw,46px)/1.05 var(--sans);letter-spacing:-.035em}
+.cap .pz{font:400 14px/1.3 var(--sans)}
+.cap.in{left:14px;bottom:14px;max-width:calc(100% - 28px)}
+.rb{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 15px;border-radius:99px;border:1px solid transparent;background:rgba(255,255,255,.94);color:#111;font:500 12.5px/1 var(--sans);white-space:nowrap;transition:background .25s,color .25s,border-color .25s}
+.rb:hover{background:#111;color:#fff;border-color:#111}
+.rb i{width:11px;height:11px;border-radius:50%;background:var(--a);box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.rb.o{border-color:#c9c5ba;background:transparent}
+.rb em{font-style:normal;font-weight:400;color:var(--mute)}
+.rb:hover em{color:inherit}
+.vbtn{position:absolute;z-index:3;right:var(--pad);bottom:clamp(18px,2.6vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center}
+.vbtn svg{width:14px;height:14px;fill:#fff}
+.vbtn .pl{display:none}.vbtn.paused .pl{display:block}.vbtn.paused .ps{display:none}
+.im .vbtn{right:12px;bottom:12px;width:36px;height:36px}
+.hero{margin-top:calc(-1 * var(--hh))}
+.js .hero.pin{position:sticky;top:0;z-index:0}
+.js .hero.cov{visibility:hidden}
+.rest{position:relative;z-index:1;display:flow-root;background:var(--bg)}
+.btn.sm{min-height:38px;padding:0 18px}
+@media (max-width:900px){.one{height:62vw}.hero{height:72vw}}
+@media (max-width:620px){
+  .one,.hero{height:auto}.one .im{height:auto;aspect-ratio:4/5;--op:var(--opm,50% 50%)}
+  .one .im.tall{aspect-ratio:9/16}
+}
+</style>
+<section class="blk one sh hero" aria-label="Knit Drop">
+  <div class="im" style="--op:50% 40%"><video id="v0" autoplay muted loop playsinline preload="auto" poster="hero3.jpg"><source src="hero3.mp4" type="video/mp4"></video></div>
+  <div class="cap">
+    <p class="lb">Knit Drop · Triko kataloğu</p>
+    <h1>FW Star Banner Knit</h1>
+    <p class="pz">₺1.499,00 · 5 renk</p>
+    <a class="rb" href="#renkler">Şimdi satın al</a>
+  </div>
+  <button class="vbtn" data-v="v0" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
+  <button class="sbtn" id="snd" data-v="v0" aria-label="Sesi aç" aria-pressed="false"><svg class="off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg><svg class="on" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg></button>
+</section>
+<div class="rest">
+<section id="renkler" aria-label="Renkler">
+  <div class="tiles" id="tiles" tabindex="0">
+    <a class="tl" id="bordo" href="https://www.flawwears.com/three-stripe-boxy-fit-knit4" target="_top" rel="noopener"><img src="c-bordo2.webp" width="640" height="960" alt="Bordo Three Stripe Boxy Fit Knit, önden boydan" loading="lazy"><img class="bk" src="p-bordo-kiz.webp" width="640" height="960" alt="" loading="lazy"><span class="tc"><b><i>01</i>BORDO</b><span>₺1.499,00</span></span></a>
+    <a class="tl" id="lacivert" href="https://www.flawwears.com/three-stripe-boxy-fit-knit2" target="_top" rel="noopener"><img src="c-lacivert.webp" width="900" height="1350" alt="Lacivert Three Stripe Boxy Fit Knit, önden boydan" loading="lazy"><img class="bk" src="b-lacivert.webp" width="900" height="1350" alt="" loading="lazy"><span class="tc"><b><i>02</i>LACİVERT</b><span>₺1.499,00</span></span></a>
+    <a class="tl" id="yesil" href="https://www.flawwears.com/three-stripe-boxy-fit-knit" target="_top" rel="noopener"><img src="c-yesil.webp" width="900" height="1350" alt="Yeşil Three Stripe Boxy Fit Knit, önden boydan" loading="lazy"><img class="bk" src="b-yesil.webp" width="500" height="750" alt="" loading="lazy"><span class="tc"><b><i>03</i>YEŞİL</b><span>₺1.499,00</span></span></a>
+    <a class="tl" id="gri" href="https://www.flawwears.com/three-stripe-boxy-fit-knit3" target="_top" rel="noopener"><img src="c-gri.webp" width="880" height="1320" alt="Gri Three Stripe Boxy Fit Knit, önden boydan" loading="lazy"><img class="bk" src="b-gri.webp" width="500" height="750" alt="" loading="lazy"><span class="tc"><b><i>04</i>GRİ</b><span>₺1.499,00</span></span></a>
+    <a class="tl" id="siyah" href="https://www.flawwears.com/three-stripe-boxy-fit-knit1" target="_top" rel="noopener"><img src="c-siyah.webp" width="900" height="1350" alt="Siyah Three Stripe Boxy Fit Knit, önden boydan" loading="lazy"><img class="bk" src="b-siyah.webp" width="500" height="750" alt="" loading="lazy"><span class="tc"><b><i>05</i>SİYAH</b><span>₺1.499,00</span></span></a>
+  </div>
+</section>
+
+<style>
+.k{font:700 11px/1.3 var(--sans);letter-spacing:.14em}
+.plate{position:relative;display:grid;margin-top:var(--g);height:clamp(620px,62vw,900px);background:#dfd0c5;color:var(--ink)}
+.plate>.im{position:absolute;inset:0;background:#dfd0c5}
+.plate>.im img{object-position:50% 30%}
+.pl{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 40% minmax(0,1fr);grid-template-rows:1fr 1fr;padding:clamp(24px,3vw,48px) var(--pad)}
+.th{grid-column:1;grid-row:1;align-self:end}
+.tb{grid-column:1;grid-row:2;align-self:start}
+.pn{margin-top:14px;font:500 clamp(30px,3.7vw,58px)/.98 var(--sans);letter-spacing:-.045em;text-wrap:balance}
+.pt{margin-top:16px;max-width:36ch;font-size:15px;color:#2b2824}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.plate .rb.o{border-color:rgba(17,17,17,.34);background:rgba(244,242,237,.5)}
+.plate .rb.o:hover{background:#111;border-color:#111}
+.ky{grid-column:3;grid-row:1/3;align-self:center;justify-self:end;width:min(100%,400px)}
+.ky div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid rgba(17,17,17,.24);font-size:14px;line-height:1.4}
+.ky div:last-child{border-bottom:1px solid rgba(17,17,17,.24)}
+.ky dt{padding-top:3px;font:700 10.5px/1.4 var(--sans);letter-spacing:.12em;color:#4d4841}
+.ky dd span{margin-left:6px;font-size:12.5px;color:#4d4841}
+@media (max-width:999px){
+  .plate{height:auto;aspect-ratio:1075/1600}
+  .plate>.im{inset:8.56% 0 0 0}
+  .plate>.im img{object-position:50% 100%;-webkit-mask-image:linear-gradient(rgba(0,0,0,0),#000 7%);mask-image:linear-gradient(rgba(0,0,0,0),#000 7%)}
+  .pl{display:block;padding:22px var(--pad) 0;text-align:center}
+  .pn{margin-top:10px;font-size:clamp(30px,5.2vw,44px)}
+  .pt{margin:10px auto 0}
+  .sw{justify-content:center;margin-top:14px}
+  .ky{position:absolute;top:39.5%;left:var(--pad);right:var(--pad);width:auto;justify-self:stretch;align-self:auto;display:grid;grid-template-columns:minmax(0,1fr) 40% minmax(0,1fr);grid-auto-flow:column;grid-template-rows:repeat(4,auto);text-align:left}
+  .ky div{display:block;padding:9px 0 11px;font-size:13.5px}
+  .ky div:nth-child(-n+4){grid-column:1}
+  .ky div:nth-child(n+5){grid-column:3}
+  .ky div:nth-child(4){border-bottom:1px solid rgba(17,17,17,.24)}
+  .ky dt{padding:0 0 3px}
+}
+@media (max-width:620px){
+  .plate{display:block;aspect-ratio:auto;background:#dfd0c5}
+  .plate>.im{position:relative;inset:auto;aspect-ratio:1075/1463}
+  .plate>.im img{object-position:50% 50%;-webkit-mask-image:none;mask-image:none}
+  .pl{position:static;padding:0}
+  .th{position:absolute;z-index:1;top:0;left:0;right:0;padding:14px var(--pad) 0}
+  .pn{margin-top:6px;font-size:25px}
+  .tb{padding:16px var(--pad) 4px}
+  .pt{margin-top:0}
+  .ky{position:static;display:block;width:auto;padding:14px var(--pad) 22px}
+  .ky div{display:grid;grid-template-columns:86px minmax(0,1fr);padding:9px 0}
+  .ky div:nth-child(4){border-bottom:0}
+  .ky dt{padding-top:3px}
+}
+.two{--cols:repeat(2,minmax(0,1fr))}
+.two .im{aspect-ratio:4/5}
+@media (max-width:620px){.two{--cols:minmax(0,1fr)}}
+
+/* premium gramaj */
+.pg{display:grid;grid-template-columns:minmax(0,1fr) clamp(230px,31vw,400px);grid-template-areas:"tx st" "sg st";align-items:center;column-gap:clamp(20px,4vw,72px);row-gap:clamp(16px,2vw,28px);margin-top:var(--g);padding:clamp(26px,3.6vw,56px) var(--pad);background:#dfd0c5;color:var(--ink);overflow:hidden}
+.pgx{grid-area:tx;align-self:end}
+.pgh{margin-top:10px;font:300 clamp(36px,5.3vw,78px)/.95 var(--sans);letter-spacing:-.055em}
+.pgh b{font-weight:700}
+.pgs{margin-top:clamp(10px,1.3vw,18px);max-width:31ch;font:300 clamp(17px,1.9vw,27px)/1.25 var(--sans);letter-spacing:-.02em;text-wrap:pretty}
+.pgs b{font-weight:700}
+.pgs .c{color:#1B2444}
+.pgs .w{color:#7A1F2E}
+.sg{grid-area:sg;align-self:start;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 10px;max-width:720px;margin:0;padding:0;list-style:none}
+.sg li{font:700 10px/1.35 var(--sans);letter-spacing:.12em}
+.sg i{display:block;height:3px;margin-bottom:8px;background:rgba(17,17,17,.18);overflow:hidden}
+.sg i::before{content:"";display:block;height:100%;background:#7A1F2E;transform-origin:0 50%}
+.ld{grid-area:st;position:relative}
+.ld-st{position:relative;aspect-ratio:1/1}
+.ld-g{position:absolute;inset:4% 4% 14%;border-radius:50%;background:radial-gradient(closest-side,rgba(122,31,46,.34),rgba(122,31,46,.12) 60%,rgba(122,31,46,0));opacity:0}
+.ld-p{position:absolute;left:15%;top:12%;width:70%;height:auto;transform-origin:50% 100%;filter:drop-shadow(0 8px 10px rgba(70,45,28,.26))}
+.ld-x{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ld-x .lt{font:700 40px var(--sans);letter-spacing:.1em;fill:#111}
+.ld-x .p1,.ld-x .p2,.ld-x .da,.ld-x .dz,.ld-x .nd,.ld-x .dm path{fill:none;stroke:#111;stroke-linecap:round;stroke-linejoin:round}
+.ld-x .p1{stroke-width:8}.ld-x .p2{stroke-width:5}
+.ld-x .da{stroke-width:5;opacity:.45}
+.ld-x .dz{stroke:#7A1F2E;stroke-width:12}
+.ld-x .nd{stroke-width:6;transform:rotate(55deg)}
+.ld-x .dp{fill:#111}
+.ld-x .dm path{stroke-width:5}
+.ld-x .lens,.ld-x .cd,.ld-x .bx,.ld-x .dm,.ld-x .hb{opacity:0}
+.ld-x .lens,.ld-x .lm,.ld-x .ln,.ld-x .hb{transform-box:fill-box;transform-origin:50% 50%}
+.ld-x .ls{fill:rgba(40,25,15,.22)}
+.ld-x .lr{fill:none;stroke:#f6f0e4;stroke-width:10}
+.ld-x .cd{fill:#1B2444;stroke:#f6f0e4;stroke-width:3}
+.ld-x .bx{fill:none;stroke:#111;stroke-width:5;stroke-dasharray:12 10}
+.ld-x .hc{fill:#f6f0e4;stroke:rgba(0,0,0,.14);stroke-width:2}
+.ld-x .hh{fill:#7A1F2E}
+.lbt{position:absolute;right:0;bottom:0;width:30px;height:30px;border-radius:50%;border:1px solid rgba(17,17,17,.4);display:none;place-items:center}
+.lbt svg{width:11px;height:11px;fill:#111}
+.lbt .pl{display:none}.pg.hold .lbt .pl{display:block}.pg.hold .lbt .ps{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .js .lbt{display:grid}
+  .sg li{animation:16s linear infinite}
+  .sg li:nth-child(1){animation-name:sl1}.sg li:nth-child(2){animation-name:sl2}.sg li:nth-child(3){animation-name:sl3}.sg li:nth-child(4){animation-name:sl4}
+  .sg i::before{animation:16s linear infinite}
+  .sg li:nth-child(1) i::before{animation-name:sb1}.sg li:nth-child(2) i::before{animation-name:sb2}.sg li:nth-child(3) i::before{animation-name:sb3}.sg li:nth-child(4) i::before{animation-name:sb4}
+  .ld-p{animation:ldp 16s linear infinite}
+  .ld-g{animation:ldg 16s ease-in-out infinite}
+  .ld-x .pf{animation:ldpf 16s ease-out infinite}
+  .ld-x .nd{animation:ldnd 16s ease-in-out infinite}
+  .ld-x .la{animation:ldla 16s cubic-bezier(.2,.8,.2,1) infinite}
+  .ld-x .lm{animation:ldlm 16s linear infinite}
+  .ld-x .ca{animation:ldca 16s linear infinite}
+  .ld-x .cb{animation:ldcb 16s linear infinite}
+  .ld-x .bx{animation:ldbx 16s linear infinite}
+  .ld-x .dm{animation:lddm 16s linear infinite}
+  .ld-x .lb{animation:ldlb 16s cubic-bezier(.2,.8,.2,1) infinite}
+  .ld-x .ln{animation:ldln 16s ease-in-out infinite}
+  .ld-x .hb{animation:ldhb 16s ease-in-out infinite}
+  .js .pg:not(.run) .ld *,.js .pg:not(.run) .sg li,.js .pg:not(.run) .sg i::before,.pg.hold .ld *,.pg.hold .sg li,.pg.hold .sg i::before{animation-play-state:paused}
+}
+@keyframes sl1{0%{opacity:.4}1.5%,97.5%{opacity:1}100%{opacity:.4}}
+@keyframes sl2{0%,25%{opacity:.4}26.5%,97.5%{opacity:1}100%{opacity:.4}}
+@keyframes sl3{0%,50%{opacity:.4}51.5%,97.5%{opacity:1}100%{opacity:.4}}
+@keyframes sl4{0%,75%{opacity:.4}76.5%,97.5%{opacity:1}100%{opacity:.4}}
+@keyframes sb1{0%{transform:scaleX(0)}24.5%,97.5%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes sb2{0%,25%{transform:scaleX(0)}49.5%,97.5%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes sb3{0%,50%{transform:scaleX(0)}74.5%,97.5%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes sb4{0%,75%{transform:scaleX(0)}96.5%,97.5%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ldp{0%{opacity:0;transform:translateY(-26%)}1.2%{opacity:1;transform:translateY(-26%);animation-timing-function:cubic-bezier(.55,0,1,.45)}5%{transform:translateY(2.4%) scale(1.03,.95)}7%{transform:translateY(-.6%)}9%{transform:translateY(.6%)}11%,98%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ldpf{0%,4.6%{transform:none}5%{transform:translateY(16px)}7%{transform:translateY(-4px)}9%{transform:translateY(4px)}11%,100%{transform:none}}
+@keyframes ldnd{0%,4.6%{transform:rotate(-62deg)}6.6%{transform:rotate(72deg)}8.6%{transform:rotate(46deg)}10.6%{transform:rotate(61deg)}12.6%,97%{transform:rotate(55deg)}100%{transform:rotate(-62deg)}}
+@keyframes ldla{0%,25%{opacity:0;transform:scale(.2)}29.5%,47%{opacity:1;transform:scale(1)}50%,100%{opacity:0;transform:scale(.6)}}
+@keyframes ldlm{0%,27%{transform:scale(1)}49%,100%{transform:scale(1.45)}}
+@keyframes ldca{0%,29%{opacity:0;transform:translate(0,0)}31%{opacity:1;transform:translate(0,0)}36.5%{opacity:1;transform:translate(104px,0)}40%{opacity:.75;transform:translate(70px,38px)}43%,100%{opacity:0;transform:translate(52px,96px)}}
+@keyframes ldcb{0%,34%{opacity:0;transform:translate(0,0)}36%{opacity:1;transform:translate(0,0)}41.5%{opacity:1;transform:translate(110px,0)}45%{opacity:.75;transform:translate(76px,38px)}48%,100%{opacity:0;transform:translate(58px,96px)}}
+@keyframes ldbx{0%,50%{opacity:0;stroke-dashoffset:2200}51%{opacity:1;stroke-dashoffset:2200}60%,73%{opacity:1;stroke-dashoffset:0}75%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes lddm{0%,57%{opacity:0}61%,73%{opacity:1}75%,100%{opacity:0}}
+@keyframes ldlb{0%,75%{opacity:0;transform:scale(.2)}79.5%,96%{opacity:1;transform:scale(1)}98.5%,100%{opacity:0;transform:scale(.6)}}
+@keyframes ldln{0%,81%{transform:scale(1.12)}85%{transform:scale(1.34,1.16)}89%{transform:scale(1.12)}93%{transform:scale(1.34,1.16)}97%,100%{transform:scale(1.12)}}
+@keyframes ldhb{0%,80%{opacity:0;transform:scale(.3)}83%{opacity:1;transform:scale(1.16)}85%{opacity:1;transform:scale(1)}89%{opacity:1;transform:scale(1.14)}91%{opacity:1;transform:scale(1)}94%{opacity:1;transform:scale(1.14)}96%{opacity:1;transform:scale(1)}98.5%,100%{opacity:0;transform:scale(1)}}
+@keyframes ldg{0%,75%{opacity:0;transform:scale(.85)}83%{opacity:1;transform:scale(1)}95%{opacity:1;transform:scale(1.06)}100%{opacity:0;transform:scale(1.06)}}
+@media (max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){
+  .pg{grid-template-columns:minmax(0,1fr);grid-template-areas:"tx" "st" "sg"}
+  .ld{width:min(76vw,300px);justify-self:center}
+}
+
+/* kaydırmalı afiş banner'ı */
+.sl{position:relative;margin-top:var(--g)}
+.st{display:flex;gap:var(--g);height:clamp(430px,66vw,720px);margin:0;padding:0;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.st::-webkit-scrollbar{display:none}
+.sx{flex:none;height:100%;scroll-snap-align:start;background:#2b2420}
+.sx img{display:block;height:100%;width:auto;max-width:none}
+.sc{position:absolute;z-index:2;right:var(--pad);bottom:clamp(14px,2vw,26px);display:flex;gap:6px}
+.sc button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.8);background:rgba(20,16,14,.34);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center;color:#fff}
+.sc svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sc .pp svg{width:13px;height:13px;fill:#fff;stroke:none}
+.sc .pp .pl{display:none}.sl.hold .pp .pl{display:block}.sl.hold .pp .ps{display:none}
+
+/* renkler: ana banner videosunun hemen altında tek sıra; her renk ürün sayfasına gider */
+.phead{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:8px var(--pad)}
+.phead b{font:700 11px/1.3 var(--sans);letter-spacing:.14em}
+.pr2{display:flex;align-items:center;gap:12px;flex:none;font-size:13px;color:var(--mute)}
+.rbs{display:flex;gap:6px}
+.rbs button{width:36px;height:36px;border-radius:50%;border:1px solid rgba(17,17,17,.3);display:grid;place-items:center;color:var(--ink)}
+.rbs svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#renkler{margin-top:var(--g);scroll-margin-top:calc(var(--g) - 10px)}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g)}
+.tl{position:relative;display:block;aspect-ratio:3/5;overflow:hidden;background:#3a2c22;color:#fff}
+.tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .9s var(--out)}
+.tl .bk{opacity:0}
+.tl::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.62));pointer-events:none}
+.tc{position:absolute;z-index:2;left:12px;right:12px;bottom:12px;display:flex;align-items:baseline;justify-content:space-between;gap:4px 8px;flex-wrap:wrap}
+.tc b{display:flex;gap:.5em;font:700 12px/1.3 var(--sans);letter-spacing:.1em}
+.tc b i{font-style:normal;font-weight:400;opacity:.75}
+.tc span{font:400 12.5px/1.3 var(--sans)}
+@media (hover:hover){.tl:hover .bk{opacity:1}.tl:hover img{transform:scale(1.025)}}
+@media (max-width:620px){
+  .tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .tiles::-webkit-scrollbar{display:none}
+  .tl{flex:0 0 46vw;scroll-snap-align:start}
+}
+/* föy + video */
+.sp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,.5625fr);gap:var(--g);width:min(100%,122.6vh);width:min(100%,122.6svh);margin:var(--g) auto 0}
+.sp .im:first-child{aspect-ratio:4/5}
+.sp .im:last-child{aspect-ratio:9/16}
+@media (max-width:620px){.sp{grid-template-columns:minmax(0,1fr);width:100%}}
+</style>
+<section class="sp" aria-label="Ürün föyü ve video">
+  <div class="im"><img src="k-info2.webp" width="1200" height="1500" alt="Three Stripe Boxy Fit Knit ürün föyü: krem perde önünde tüylü zeminde lacivert ve bordo trikolu iki model, havada tüyler. Önden FLAW ve arkadan CULT görünüm, örgü yazı yakın çekimleri. Yoğun örme, box fit, kış katmanı; box fit silüet, yoğun örme doku, düşük omuz, üç şerit, uzun ribana" loading="lazy"></div>
+  <div class="im"><video id="v4" autoplay muted loop playsinline preload="metadata" poster="kint7.jpg"><source src="kint7.mp4" type="video/mp4"></video><button class="vbtn" data-v="v4" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button></div>
+</section>
+
+<section class="gm" id="gramaj" data-s="1" aria-label="Premium gramaj">
+  <div class="gm-bg" aria-hidden="true"></div>
+  <div class="gm-tx">
+    <p class="gm-k">FW STAR BANNER KNIT</p>
+    <h2 class="gm-h">PREMIUM<br>GRAMAJ.</h2>
+    <p class="gm-sub">YOĞUN ÖRME / BOX FIT / KIŞ KATMANI</p>
+    <p class="gm-p"><b class="c">Soğuk savar</b> iplik yapısı ile içinizi <b class="w">sıcacık</b> tutarken, <b>pamuksu</b> yapısı ile kalplerinizi <b class="w">yumuşatacak.</b></p>
+  </div>
+  <ol class="gm-sg" aria-label="Özellikler"><li><button type="button" data-s="1" aria-pressed="true"><em>01</em><b>PREMIUM GRAMAJ</b><span>Bu gramajı herkes kaldıramaz.</span><i></i></button></li><li><button type="button" data-s="2" aria-pressed="false"><em>02</em><b>SOĞUK SAVAR İPLİK</b><span>İçinizi sıcacık tutar.</span><i></i></button></li><li><button type="button" data-s="3" aria-pressed="false"><em>03</em><b>BOXY FIT</b><span>Forma değil, tavra oturur.</span><i></i></button></li><li><button type="button" data-s="4" aria-pressed="false"><em>04</em><b>PAMUKSU DOKU</b><span>Kalpleri yumuşatır.</span><i></i></button></li></ol>
+  <div class="gm-st">
+    <div class="gm-sh" aria-hidden="true"></div>
+    <img class="gm-ph" src="f-bordo.webp" width="700" height="661" alt="Bordo Three Stripe Boxy Fit Knit; krem şeritte lacivert FLAW örgü yazısı, kollarda krem şerit" loading="lazy">
+    <div class="gm-box" aria-hidden="true"><span class="w">GENİŞ GÖVDE</span><span class="h">KISA BOY</span></div>
+    <i class="gm-dot" aria-hidden="true"></i>
+    <div class="gm-lens" aria-hidden="true"><img class="r" src="l-rib.webp" width="400" height="400" alt="" loading="lazy"><img class="d" src="l-doku.webp" width="400" height="400" alt="" loading="lazy"></div>
+    <div class="gm-tags" aria-live="polite"><p class="gm-tag" data-s="1"><b>PREMIUM GRAMAJ</b><span>Bu gramajı herkes kaldıramaz.</span></p><p class="gm-tag" data-s="2"><b>SOĞUK SAVAR İPLİK</b><span>İçinizi sıcacık tutar.</span></p><p class="gm-tag" data-s="3"><b>BOXY FIT</b><span>Forma değil, tavra oturur.</span></p><p class="gm-tag" data-s="4"><b>PAMUKSU DOKU</b><span>Kalpleri yumuşatır.</span></p></div>
+  </div>
+</section>
+
+<section class="blk kb" id="triko" aria-label="Ürün: Three Stripe Boxy Fit Knit">
+  <div class="im"><picture><source media="(max-width:760px)" srcset="k-bnr-m.webp" width="767" height="1200"><img src="k-bnr-d.webp" width="1920" height="859" alt="Krem perde önünde tüylü zeminde yeşil ve gri Three Stripe Boxy Fit Knit giyen iki model. Three Stripe Boxy Fit Knit: premium gramaj triko, soğuk havada katmanlamak için rahat boxy fit. Örgü: soğuk savar iplik, içinizi sıcacık tutar. Gramaj: premium gramaj, bu gramajı herkes kaldıramaz. Kalıp: box fit, düşük omuz, forma değil tavra oturur. Beden: XS-S, M-L, L-XL. Fiyat: ₺1.499,00 KDV dahil." loading="lazy"></picture></div>
+</section>
+
+<section class="sl" id="afis" aria-label="Ürün anlatımı afişleri" aria-roledescription="kaydırmalı banner">
+  <ul class="st" id="afisRow">
+    <li class="sx"><img src="po-a.webp" width="1080" height="1350" alt="Gri triko arkadan, sırtta krem şeritte bordo CULT yazısı, krem perde önünde. Yazı: BOXY FIT. RAHATLIĞIN EN KARAKTERLİ FORMU." loading="lazy"></li>
+    <li class="sx"><img src="po-b.webp" width="1080" height="1350" alt="Yeşil trikonun örgüsünün yakın çekimi, krem şeritte bordo FLAW yazısı. Yazı: HİSSETMEN İÇİN TASARLANDI. YUMUŞAK DOKU, SERT TAVIR." loading="lazy"></li>
+    <li class="sx"><img src="po-c.webp" width="1080" height="1350" alt="Lacivert trikoya sarılan bir model, havada uçuşan tüyler. Yazı: PREMIUM GRAMAJ. YOĞUN ÖRGÜ, NET DURUŞ." loading="lazy"></li>
+    <li class="sx"><img src="po-d.webp" width="1080" height="1350" alt="Bordo trikonun yakın çekimi, krem şeritte lacivert CULT örgü yazısı, üstünde tüyler. Yazı: SOĞUĞA KARŞI. SICAK KAL, TAVRINDAN ÖDÜN VERME." loading="lazy"></li>
+    <li class="sx" aria-hidden="true"><img src="po-a.webp" width="1080" height="1350" alt="" data-a="Gri triko arkadan, sırtta krem şeritte bordo CULT yazısı, krem perde önünde. Yazı: BOXY FIT. RAHATLIĞIN EN KARAKTERLİ FORMU." loading="lazy"></li>
+    <li class="sx" aria-hidden="true"><img src="po-b.webp" width="1080" height="1350" alt="" data-a="Yeşil trikonun örgüsünün yakın çekimi, krem şeritte bordo FLAW yazısı. Yazı: HİSSETMEN İÇİN TASARLANDI. YUMUŞAK DOKU, SERT TAVIR." loading="lazy"></li>
+    <li class="sx" aria-hidden="true"><img src="po-c.webp" width="1080" height="1350" alt="" data-a="Lacivert trikoya sarılan bir model, havada uçuşan tüyler. Yazı: PREMIUM GRAMAJ. YOĞUN ÖRGÜ, NET DURUŞ." loading="lazy"></li>
+    <li class="sx" aria-hidden="true"><img src="po-d.webp" width="1080" height="1350" alt="" data-a="Bordo trikonun yakın çekimi, krem şeritte lacivert CULT örgü yazısı, üstünde tüyler. Yazı: SOĞUĞA KARŞI. SICAK KAL, TAVRINDAN ÖDÜN VERME." loading="lazy"></li>
+  </ul>
+</section>
+
+<section class="blk two" aria-label="Bordo: yerde ürün ve üzerinde video">
+  <div class="im"><img src="k-yer-bordo.webp" width="1080" height="1350" alt="Krem tüylü zeminin üstüne serilmiş bordo Three Stripe Boxy Fit Knit; krem şerit üzerinde siyah örgü FLAW yazısı, kollarda krem şerit, üstünde tüyler" loading="lazy"><div class="cap in"><a class="rb" href="https://www.flawwears.com/three-stripe-boxy-fit-knit4" target="_top" rel="noopener"><i style="--a:#7A1F2E"></i>Bordo</a></div></div>
+  <div class="im" style="--op:50% 42%"><video id="v3" autoplay muted loop playsinline preload="metadata" poster="kint6.jpg"><source src="kint6.mp4" type="video/mp4"></video><button class="vbtn" data-v="v3" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button></div>
+</section>
+
+<section class="blk one sh yt" aria-label="Kampanya: bordo ve lacivert">
+  <div class="im" style="--op:50% 15%;--opm:58% 50%"><img src="k-yatan.webp" width="1920" height="1080" alt="Tüy dolu krem halının üstünde yatan iki model; biri lacivert trikoyla önden FLAW, diğeri bordo trikoyla arkadan CULT yazısını gösteriyor, üstlerinde tüyler" loading="lazy"></div>
+  <div class="cap"><div class="btns"><a class="rb" href="https://www.flawwears.com/three-stripe-boxy-fit-knit4" target="_top" rel="noopener"><i style="--a:#7A1F2E"></i>Bordo</a><a class="rb" href="https://www.flawwears.com/three-stripe-boxy-fit-knit2" target="_top" rel="noopener"><i style="--a:#1B2444"></i>Lacivert</a></div></div>
+</section>
+
+<section class="blk thin sh" aria-label="Video: tüyler arasında örgü yakın çekim">
+  <div class="im"><video id="v1" autoplay muted loop playsinline preload="metadata" poster="kint.jpg"><source src="kint.mp4" type="video/mp4"></video></div>
+  <div class="cap"><a class="rb cta-big" href="#renkler">Satın al<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <button class="vbtn" data-v="v1" aria-label="Videoyu durdur veya oynat"><svg class="ps" viewBox="0 0 16 16"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
+</section>
+</div>
+</main>
+
+<style>
+.foot{margin-top:0;border-top:0;padding:52px var(--pad) 28px;font-size:13.5px}
+.fcols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;max-width:1160px;margin:0 auto}
+.fcols h5{margin:0 0 12px;font:700 12px/1.4 var(--sans);letter-spacing:.06em}
+.fcols a{display:block;padding:5px 0;color:#3f3a34}.fcols a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.fbase{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);text-align:center;font-size:12px;color:var(--mute)}
+.fbase b{color:var(--ink)}
+@media (max-width:900px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.buy{position:fixed;z-index:40;left:0;right:0;bottom:0;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(233,224,214,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(105%);transition:transform .4s var(--out)}
+.buy.on{transform:none}
+.buy b{display:block;font:500 13.5px/1.25 var(--sans)}.buy span{font-size:13px;color:var(--mute)}
+@media (max-width:760px){.js .buy{display:flex}.js .foot{padding-bottom:92px}}
+
+/* Ticimax içinde gömülü sürüm: Ticimax'in kendi menüsü ve footer'ı görünür, bizimkiler gizli */
+:root{--hh:0px!important}
+.hdr,.mq,.menu,.scrim{display:none!important}
+html{scroll-padding-top:10px}
+</style>
+<footer class="foot">
+  <div class="fcols">
+    <div><h5>KURUMSAL</h5><a href="https://www.flawwears.com/hakkimizda" target="_top" rel="noopener">Hakkımızda</a><a href="https://www.flawwears.com/franchise" target="_top" rel="noopener">Franchise Başvuru Formu</a><a href="https://www.flawwears.com/magazalarimiz1" target="_top" rel="noopener">Mağazalarımız</a><a href="https://www.flawwears.com/flaw-iletisim" target="_top" rel="noopener">Bize Ulaşın</a><a href="https://www.flawwears.com/flaw-affiliate" target="_top" rel="noopener">Flaw Affiliate</a></div>
+    <div><h5>YARDIM</h5><a href="https://www.flawwears.com/hesabim" target="_top" rel="noopener">Hesabım</a><a href="https://www.flawwears.com/teslimat-ve-iade-kurallari" target="_top" rel="noopener">Teslimat ve İade</a><a href="https://www.flawwears.com/kolayiade.aspx#/" target="_top" rel="noopener">Kolay İade</a><a href="https://www.flawwears.com/sss-1" target="_top" rel="noopener">SSS</a></div>
+    <div><h5>KATEGORİLER</h5><a href="https://www.flawwears.com/new-drop" target="_top" rel="noopener">New Drop</a><a href="https://www.flawwears.com/flaw-atelier" target="_top" rel="noopener">Flaw Atelier</a><a href="https://www.flawwears.com/erkek-tisort" target="_top" rel="noopener">Oversize Tişört</a><a href="https://www.flawwears.com/erkek-pantolon" target="_top" rel="noopener">Pantolon</a><a href="https://www.flawwears.com/kadin" target="_top" rel="noopener">Kadın</a><a href="https://www.flawwears.com/erkek" target="_top" rel="noopener">Erkek</a></div>
+    <div><h5>KOLEKSİYON</h5><a href="https://www.flawwears.com/flaw-atelier" target="_top" rel="noopener">Flaw Atelier</a><a href="https://www.flawwears.com/gentleman-boy-koleksiyon" target="_top" rel="noopener">Gentleman Boy</a><a href="https://www.flawwears.com/daily-basics" target="_top" rel="noopener">Daily Basics</a></div>
+    <div><h5>SOSYAL MEDYA</h5><a href="https://www.instagram.com/flawwear/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@flawwear" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/flawwear" target="_blank" rel="noopener">Facebook</a><a href="https://www.flawwears.com/blog" target="_top" rel="noopener">Blog</a></div>
+  </div>
+  <p class="fbase">Copyright © 2026 <b>FLAWWEARS</b> All rights reserved.</p>
+</footer>
+<div class="buy" id="buy"><div><b>FW Star Banner Knit</b><span>₺1.499,00 · 5 renk</span></div><a class="btn dark" href="#renkler">Rengini seç</a></div>
+
+<script>
+(function(){
+"use strict";
+var d=document,root=d.documentElement;root.classList.add("js");
+var $=function(id){return d.getElementById(id)};
+/* header: hero üstünde şeffaf, kaydırınca beyaz */
+/* hero videosu ekranın tepesinde sabit kalır, devamındaki içerik üstüne kayarak onu kapatır; tamamen kapanınca video durur */
+var hdr=$("hdr"),hero=d.querySelector(".hero"),buy=$("buy"),urun=$("renkler"),tick=false;
+var rest=d.querySelector(".rest"),hv=hero.querySelector("video"),cov=false,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* video ekrana sığmıyorsa (yatay telefon) sabitlenmez, normal kayar: alt kısmındaki yazı ve düğme kapanmasın */
+function fit(){hero.classList.toggle("pin",hero.offsetHeight<=window.innerHeight)}
+if(hv)hv.addEventListener("play",function(){if(cov)hv.pause()});
+hero.addEventListener("focusin",function(e){if(e.target.matches&&e.target.matches(":focus-visible")&&rest.getBoundingClientRect().top<e.target.getBoundingClientRect().bottom+8)window.scrollTo(0,0)});
+function onScroll(){
+  var y=window.scrollY||root.scrollTop;
+  var c=rest.getBoundingClientRect().top<=0;
+  if(c!==cov){cov=c;hero.classList.toggle("cov",c);if(hv){if(c)hv.pause();else if(!calm&&hv.dataset.user!=="pause")hv.play().catch(function(){})}}
+  var lh=window.__loopHero,lq=lh&&lh.getBoundingClientRect();
+  hdr.classList.toggle("top",y<Math.max(40,hero.offsetHeight-hdr.offsetHeight-20)||!!(lq&&lq.top<=hdr.offsetHeight&&lq.bottom>hdr.offsetHeight+20));
+  var r=urun.getBoundingClientRect(),vh=window.innerHeight;
+  buy.classList.toggle("on",y>hero.offsetHeight*.8&&!(r.top<vh*.8&&r.bottom>40)&&!(lq&&lq.top<vh));
+  tick=false;
+}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener("resize",function(){fit();onScroll()});fit();onScroll();
+/* menü */
+var menu=$("menu"),scrim=$("scrim"),mb=$("menuBtn");
+function setMenu(on){menu.classList.toggle("on",on);scrim.classList.toggle("on",on);mb.setAttribute("aria-expanded",on);if(on)$("menuX").focus({preventScroll:true})}
+mb.onclick=function(){setMenu(true)};$("menuX").onclick=scrim.onclick=function(){setMenu(false)};
+menu.addEventListener("click",function(e){if(e.target.closest("a"))setMenu(false)});
+addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+/* yatay sıra okları (mobilde kampanya kareleri) */
+d.querySelectorAll(".rbs[data-for]").forEach(function(box){
+  var row=$(box.dataset.for);if(!row)return;
+  box.innerHTML='<button data-d="-1" aria-label="Önceki"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button data-d="1" aria-label="Sonraki"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>';
+  var by=function(k){row.scrollBy({left:k*Math.max(220,row.clientWidth*.8),behavior:"smooth"})};
+  box.addEventListener("click",function(e){var b=e.target.closest("button");if(b)by(+b.dataset.d)});
+  row.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){e.preventDefault();by(1)}else if(e.key==="ArrowLeft"){e.preventDefault();by(-1)}});
+  var chk=function(){box.hidden=row.scrollWidth<=row.clientWidth+2};chk();
+  if(window.ResizeObserver)new ResizeObserver(chk).observe(row);else addEventListener("resize",chk);
+});
+/* afiş banner'ı: sonsuz, sakin akış; düğme yok, geri sarmaz. Afişler iki kez dizili, şerit yarısı kadar kayınca başa denk gelir */
+(function(){
+var row=$("afisRow");
+if(row){
+  var set=function(){var w=row.scrollWidth/2;row.style.setProperty("--afd",Math.max(20,w/38).toFixed(1)+"s")};
+  set();if(window.ResizeObserver)new ResizeObserver(set).observe(row);else addEventListener("resize",set);
+  [].forEach.call(row.querySelectorAll("img"),function(i){i.addEventListener("load",set)});
+  if(window.IntersectionObserver)new IntersectionObserver(function(es){es.forEach(function(e){row.classList.toggle("off",!e.isIntersecting)})}).observe(row);
+}
+})();
+/* premium gramaj: dört özellik sırayla gelir (ekrandayken); bir özelliğe dokununca otomatik geçiş durur */
+var pg=$("gramaj");
+if(pg){
+  var gs=1,gt=0,gauto=!matchMedia("(prefers-reduced-motion:reduce)").matches,gin=false,gbtn=[].slice.call(pg.querySelectorAll(".gm-sg button"));
+  var gset=function(n){gs=n;pg.setAttribute("data-s",n);gbtn.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.s==n?"true":"false")});
+    if(gauto){pg.classList.remove("auto");void pg.offsetWidth;pg.classList.add("auto")}};
+  var grun=function(){clearInterval(gt);if(gauto&&gin)gt=setInterval(function(){gset(gs%4+1)},4600)};
+  gbtn.forEach(function(b){b.onclick=function(){gauto=false;pg.classList.remove("auto");clearInterval(gt);gset(+b.dataset.s)}});
+  if(gauto)pg.classList.add("auto");
+  if(window.IntersectionObserver)new IntersectionObserver(function(es){es.forEach(function(e){gin=e.isIntersecting;pg.classList.toggle("run",gin);if(gin&&gauto){gset(gs)}grun()})},{threshold:.25}).observe(pg);else{gin=true;pg.classList.add("run");grun()}
+}
+/* videolar: ekrandayken oynat, hareket azaltma tercihinde durdur */
+var still=matchMedia("(prefers-reduced-motion:reduce)").matches,vids=[].slice.call(d.querySelectorAll("video"));
+vids.forEach(function(v){v.dataset.user="";if(still){v.removeAttribute("autoplay");v.pause()}});
+d.querySelectorAll(".vbtn").forEach(function(b){
+  var v=$(b.dataset.v);if(still)b.classList.add("paused");
+  b.onclick=function(){if(v.paused){v.dataset.user="play";v.play().catch(function(){});b.classList.remove("paused")}else{v.dataset.user="pause";v.pause();b.classList.add("paused")}};
+});
+if(window.IntersectionObserver&&!still){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.user!=="pause")v.play().catch(function(){})}else v.pause()})},{threshold:.2});
+  vids.forEach(function(v){io.observe(v)});
+}
+})();
+</script>
+<script>
+(function(){var b=document.getElementById("snd"),v=document.getElementById("v0");if(!b||!v)return;
+b.onclick=function(){var on=v.muted;v.muted=!on;if(on&&v.paused){v.dataset.user="play";v.play().catch(function(){});var pb=document.querySelector('.vbtn[data-v="v0"]');if(pb)pb.classList.remove("paused")}
+b.classList.toggle("live",on);b.setAttribute("aria-pressed",on?"true":"false");b.setAttribute("aria-label",on?"Sesi kapat":"Sesi aç")};})();
+</script>
+<script>
+/* sonsuz sayfa: footer'dan sonra sayfanın başı (ana video, renkler, föy) kopya olarak gelir; kopya ana video ekranın tepesine değince sayfa fark ettirmeden gerçek başa atlar */
+(function(){
+var d=document,hero=d.querySelector(".hero"),rest=d.querySelector(".rest"),foot=d.querySelector("footer.foot");
+if(!hero||!rest||!foot||!window.requestAnimationFrame)return;
+var wrap=d.createElement("div");wrap.className="loop";wrap.setAttribute("aria-hidden","true");
+var h=hero.cloneNode(true);h.classList.remove("pin","cov");
+var r=d.createElement("div");r.className="rest";
+var kids=[].slice.call(rest.children).filter(function(k){return k.tagName==="SECTION"}).slice(0,2);kids.forEach(function(k){r.appendChild(k.cloneNode(true))});
+wrap.appendChild(h);wrap.appendChild(r);
+[].forEach.call(wrap.querySelectorAll("[id]"),function(e){e.removeAttribute("id")});
+[].forEach.call(wrap.querySelectorAll("a,button,video"),function(e){e.setAttribute("tabindex","-1")});
+var vids=[].slice.call(wrap.querySelectorAll("video"));
+vids.forEach(function(v){v.removeAttribute("autoplay");v.preload="none";v.muted=true});
+foot.parentNode.insertBefore(wrap,foot.nextSibling);
+window.__loopHero=h;var hv=hero.querySelector("video"),lv=h.querySelector("video");
+if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else v.pause()})},{rootMargin:"400px 0px"});vids.forEach(function(v){io.observe(v)})}
+var busy=false;
+function chk(){busy=false;var y=window.scrollY,ct=h.getBoundingClientRect().top+y;if(y>=ct){var top0=rest.getBoundingClientRect().top+y-hero.offsetHeight;window.scrollTo({top:Math.max(0,y-(ct-top0)),left:0,behavior:"instant"});if(hv&&lv&&!lv.paused){try{hv.currentTime=lv.currentTime}catch(e){}}}}
+addEventListener("scroll",function(){if(!busy){busy=true;requestAnimationFrame(chk)}},{passive:true});
+})();
+</script>
+</body>
+</html>
